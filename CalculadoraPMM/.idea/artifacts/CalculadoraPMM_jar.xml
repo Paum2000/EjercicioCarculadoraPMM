@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="CalculadoraPMM:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/CalculadoraPMM_jar</output-path>
+    <root id="archive" name="CalculadoraPMM.jar">
+      <element id="module-output" name="CalculadoraPMM" />
+    </root>
+  </artifact>
+</component>
